@@ -5,7 +5,7 @@ import AnimateOnScroll from "../customHooks/AnimateOnScroll";
 
 const Offer = () => {
   return (
-    <section id="courses" className="bg-white py-20 sm:py-24 border-b border-stone-200">
+    <section id="courses" className="bg-white pt-20 sm:pt-24 pb-10 sm:pb-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
         <AnimateOnScroll>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
@@ -41,25 +41,6 @@ const Offer = () => {
             />
           ))}
         </div>
-
-        <AnimateOnScroll delay={150}>
-          <div className="mt-10 bg-[#faf9f7] border border-stone-200 rounded-lg px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <p className="text-sm sm:text-[15px] text-neutral-700">
-              Looking for Class 10 foundation support or a custom subject plan?{" "}
-              <span className="text-neutral-900 font-medium">
-                We tailor batches around every learner&apos;s academic needs.
-              </span>
-            </p>
-            <a
-              href="https://wa.me/918281255562"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm font-semibold text-red-700 hover:text-red-800 whitespace-nowrap underline underline-offset-4"
-            >
-              Enquire on WhatsApp &rarr;
-            </a>
-          </div>
-        </AnimateOnScroll>
       </div>
     </section>
   );

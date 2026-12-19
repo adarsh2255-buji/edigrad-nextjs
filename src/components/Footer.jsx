@@ -4,7 +4,6 @@ import {
   Instagram,
   Facebook,
   Linkedin,
-  Twitter,
   Mail,
   MapPin,
 } from "lucide-react";
@@ -77,9 +76,9 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin size={17} className="mt-0.5 shrink-0 text-red-500" />
                 <span className="text-stone-400 leading-relaxed">
-                  123 Education Street,
+                  Kayamkulam
                   <br />
-                  Knowledge City, KL 54321,
+                  Kollam
                   <br />
                   India
                 </span>
@@ -96,10 +95,10 @@ const Footer = () => {
               <li className="flex items-center gap-3">
                 <Mail size={17} className="shrink-0 text-red-500" />
                 <a
-                  href="mailto:info@edigrad.com"
-                  className="text-stone-400 hover:text-white transition-colors"
+                  href="mailto:edigradinternational@gmail.com"
+                  className="text-stone-400 hover:text-white transition-colors break-all"
                 >
-                  info@edigrad.com
+                  edigradinternational@gmail.com
                 </a>
               </li>
             </ul>
@@ -112,14 +111,25 @@ const Footer = () => {
             </h5>
             <div className="flex items-center gap-3 mb-6">
               {[
-                { label: "Facebook", icon: Facebook },
-                { label: "Instagram", icon: Instagram },
-                { label: "Twitter", icon: Twitter },
-                { label: "LinkedIn", icon: Linkedin },
-              ].map(({ label, icon: Icon }) => (
+                {
+                  label: "Facebook",
+                  href: "https://www.facebook.com/share/16YThqNm5P/",
+                  icon: Facebook,
+                },
+                {
+                  label: "Instagram",
+                  href: "https://www.instagram.com/edigradinternational/",
+                  icon: Instagram,
+                },
+                {
+                  label: "LinkedIn",
+                  href: "https://www.linkedin.com/in/edigrad-international-436659386/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+                  icon: Linkedin,
+                },
+              ].map(({ label, href, icon: Icon }) => (
                 <a
                   key={label}
-                  href="#"
+                  href={href}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}

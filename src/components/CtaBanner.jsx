@@ -2,6 +2,9 @@ import React from "react";
 import { ArrowRight } from "lucide-react";
 import AnimateOnScroll from "../customHooks/AnimateOnScroll";
 
+const DEMO_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScYS2k4V4odwY_Z-P5vpN7EADN3gN9-4vcwa6-IOR6JlbWlPw/viewform?pli=1";
+
 const CtaBanner = () => {
   return (
     <section className="bg-red-700 text-white">
@@ -23,7 +26,7 @@ const CtaBanner = () => {
 
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
               <a
-                href="https://forms.gle/your-google-form-link"
+                href={DEMO_FORM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white text-red-700 px-7 py-3.5 rounded-md font-semibold text-[15px] hover:bg-stone-100 transition-colors inline-flex items-center justify-center gap-2"

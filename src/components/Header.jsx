@@ -2,6 +2,9 @@
 import React, { useState } from "react";
 import { Menu, X } from "lucide-react";
 
+const DEMO_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScYS2k4V4odwY_Z-P5vpN7EADN3gN9-4vcwa6-IOR6JlbWlPw/viewform?pli=1";
+
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -51,7 +54,7 @@ const Header = () => {
             </a>
           ))}
           <a
-            href="https://forms.gle/your-google-form-link"
+            href={DEMO_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-red-600 text-white px-5 py-2.5 rounded-md text-sm font-semibold hover:bg-red-700 transition-colors"
@@ -86,7 +89,7 @@ const Header = () => {
           ))}
           <div className="pt-3">
             <a
-              href="https://forms.gle/your-google-form-link"
+              href={DEMO_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full text-center bg-red-600 text-white px-5 py-3 rounded-md text-sm font-semibold hover:bg-red-700 transition-colors"

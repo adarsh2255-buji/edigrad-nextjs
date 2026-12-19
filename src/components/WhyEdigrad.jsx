@@ -3,6 +3,9 @@ import { BookOpen, Award, Laptop, Target, Users, Compass } from "lucide-react";
 import FeatureCard from "./FeatureCard";
 import AnimateOnScroll from "../customHooks/AnimateOnScroll";
 
+const DEMO_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScYS2k4V4odwY_Z-P5vpN7EADN3gN9-4vcwa6-IOR6JlbWlPw/viewform?pli=1";
+
 const features = [
   {
     number: "01",
@@ -69,7 +72,7 @@ const WhyEdigrad = () => {
                 students grow confident in every subject.
               </p>
               <a
-                href="https://forms.gle/your-google-form-link"
+                href={DEMO_FORM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center text-sm font-semibold text-red-700 hover:text-red-800 border-b border-red-600 pb-0.5 transition-colors"

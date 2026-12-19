@@ -5,6 +5,7 @@ import Preloader from "@/components/Preloader";
 import Hero from "@/components/Hero";
 import Highlights from "@/components/Highlights";
 import Offer from "@/components/Offer";
+import SecondarySubjects from "@/components/SecondarySubjects";
 import WhyEdigrad from "@/components/WhyEdigrad";
 import About from "@/components/About";
 import Founder from "@/components/Founder";
@@ -31,6 +32,7 @@ export default function Home() {
       <Hero />
       <Highlights />
       <Offer />
+      <SecondarySubjects />
       <WhyEdigrad />
       <About />
       <Founder />

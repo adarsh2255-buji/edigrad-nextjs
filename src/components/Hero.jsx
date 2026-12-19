@@ -1,6 +1,9 @@
 import React from "react";
 import { ArrowRight, BookOpen } from "lucide-react";
 
+const DEMO_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScYS2k4V4odwY_Z-P5vpN7EADN3gN9-4vcwa6-IOR6JlbWlPw/viewform?pli=1";
+
 const Hero = () => {
   return (
     <section className="bg-[#faf9f7] border-b border-stone-200">
@@ -29,7 +32,7 @@ const Hero = () => {
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 hero-fade-in-delay-2">
               <a
-                href="https://forms.gle/your-google-form-link"
+                href={DEMO_FORM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-red-600 text-white px-7 py-3.5 rounded-md font-semibold text-[15px] hover:bg-red-700 transition-colors inline-flex items-center justify-center gap-2"
