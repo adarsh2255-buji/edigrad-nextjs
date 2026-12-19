@@ -1,40 +1,41 @@
-'use client'
+"use client";
 
+import { useEffect, useState } from "react";
+import Preloader from "@/components/Preloader";
+import Hero from "@/components/Hero";
+import Highlights from "@/components/Highlights";
+import Offer from "@/components/Offer";
+import WhyEdigrad from "@/components/WhyEdigrad";
 import About from "@/components/About";
 import Founder from "@/components/Founder";
-import Hero from "@/components/Hero";
-import Offer from "@/components/Offer";
-import Preloader from "@/components/Preloader";
 import Testimonial from "@/components/Testimonial";
-import WhyEdigrad from "@/components/WhyEdigrad";
-import { useEffect, useState } from "react";
+import CtaBanner from "@/components/CtaBanner";
 
 export default function Home() {
   const [isLoading, setIsLoading] = useState(true);
 
-   useEffect(() => {
+  useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
-    }, 2500); // 2.5 seconds
-    
-    // cleanup timer
+    }, 2500);
+
     return () => clearTimeout(timer);
-  }, []); // Runs only once on mount
+  }, []);
+
+  if (isLoading) {
+    return <Preloader />;
+  }
 
   return (
-    <>
-    {isLoading ? (
-      <Preloader />
-    ) : (
-      <>
-        <Hero />
-        <Offer />
-        <WhyEdigrad />
-        <Founder />
-        <Testimonial />
-        <About />
-      </>
-    )}
-    </>
+    <div className="fade-in-site">
+      <Hero />
+      <Highlights />
+      <Offer />
+      <WhyEdigrad />
+      <About />
+      <Founder />
+      <Testimonial />
+      <CtaBanner />
+    </div>
   );
 }

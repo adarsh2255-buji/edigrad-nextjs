@@ -1,21 +1,56 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Manrope:wght@200..800&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-
 
 @theme {
-    --font-logo : "Mulish", sans-serif;
-    --font-nav : "Manrope", sans-serif;
-    --font-italic : "Italianno", cursive;
-    --font-commercial : "Commercial Script BT", cursive;
-    --font-cent : "CentSchbkCyrill BT", cursive;
-    --font-sans: 'Open Sans', sans-serif;
+  --color-brand: #dc2626;
+  --color-brand-dark: #b91c1c;
+  --color-brand-deep: #991b1b;
+  --color-brand-soft: #fef2f2;
+  --color-brand-tint: #fee2e2;
+  --color-paper: #faf9f7;
+  --color-ink: #171717;
+  --color-ink-muted: #525252;
+  --color-line: #e7e5e4;
+
+  --font-serif-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-logo: "Mulish", sans-serif;
+  --font-nav: "Manrope", sans-serif;
+  --font-italic: "Italianno", cursive;
+  --font-commercial: "Commercial Script BT", cursive;
+  --font-cent: "CentSchbkCyrill BT", Georgia, serif;
+  --font-sans: "Inter", "Open Sans", system-ui, -apple-system, sans-serif;
 }
 
 @font-face {
   font-family: "Commercial Script BT";
   src: url("/fonts/CommercialScriptBT Regular.ttf");
+  font-display: swap;
 }
+
 @font-face {
   font-family: "CentSchbkCyrill BT";
-  src: url("/fonts/CentSchbkCyrill BT Roman.ttf");  
+  src: url("/fonts/CentSchbkCyrill BT Roman.ttf");
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Minimal Swiper overrides for smooth continuous linear scrolling */
+.testimonial-swiper .swiper-wrapper {
+  align-items: stretch;
+  transition-timing-function: linear !important;
+}
+
+.testimonial-swiper .swiper-slide {
+  height: auto;
+  display: flex;
 }

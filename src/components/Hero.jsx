@@ -1,48 +1,76 @@
-import React, { useState, useEffect } from 'react'; // Import useEffect
-import {  Send} from 'lucide-react';
-
+import React from "react";
+import { ArrowRight, BookOpen } from "lucide-react";
 
 const Hero = () => {
   return (
-    <>
-    <main>
-        {/* Hero Section */}
-            <section className="bg-gray-50 relative overflow-hidden">
-              <div className="container mx-auto px-4 py-24 md:py-32 flex flex-col lg:flex-row items-center">
-                <div className="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
-                  <h1 className="text-4xl md:text-6xl font-extrabold  text-gray-900 leading-tight mb-6 hero-fade-in">
-                    Unlock Your Potential
-                    <span className="block text-red-600">in Commerce Studies.</span>
-                  </h1>
-                  <p className="text-lg md:text-xl text-gray-600 max-w-xl mx-auto lg:mx-0 mb-10 hero-fade-in-delay ">
-                    Welcome to Edigrad International, your personalized online learning bridge for Higher Secondary and Degree Commerce.
-                  </p>
-                  <div className="flex flex-col sm:flex-row justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-4 hero-fade-in-delay">
-                    <a
-                      href="https://forms.gle/your-google-form-link" // <-- !! REPLACE WITH YOUR GOOGLE FORM LINK
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-red-600 text-white px-8 py-3 rounded-lg font-medium font-sans text-lg shadow-lg hover:bg-red-700 transition-all transform hover:scale-105 inline-flex items-center justify-center"
-                    >
-                      Register for a Free Demo
-                      <Send size={20} className="ml-2" />
-                    </a>
-                  </div>
-                </div>
-                <div className="lg:w-1/2">
-                  {/* You can replace this placeholder with a relevant image */}
-                  <img 
-                    src="/img1.jpg" 
-                    alt="Online Commerce Coaching"
-                    className="rounded-lg shadow-2xl hero-fade-in"
-                    onError={(e) => e.target.src = 'https://placehold.co/600x400/FEE2E2/EF4444?text=Image+Error'}
-                  />
-                </div>
-              </div>
-            </section>
-    </main>
-    </>
-  )
-}
+    <section className="bg-[#faf9f7] border-b border-stone-200">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          {/* Text Column */}
+          <div className="lg:col-span-6 text-left">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] uppercase text-red-700 mb-5 hero-fade-in">
+              <span className="w-6 h-[2px] bg-red-600 inline-block" />
+              Personalized Online Tuition
+            </div>
 
-export default Hero
+            <h1
+              className="text-4xl sm:text-5xl lg:text-[56px] font-semibold text-neutral-900 leading-[1.1] tracking-tight mb-6 hero-fade-in"
+              style={{ fontFamily: "var(--font-serif-display)" }}
+            >
+              Discover Your Potential{" "}
+              <span className="text-red-700">Through Learning</span>
+            </h1>
+
+            <p className="text-base sm:text-lg text-neutral-600 leading-relaxed max-w-xl mb-8 hero-fade-in-delay">
+              At Edigrad International, we guide students from high school to
+              postgraduate studies with calm, structured, one-on-one and
+              small-group online tuition built around each learner&apos;s pace.
+            </p>
+
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 hero-fade-in-delay-2">
+              <a
+                href="https://forms.gle/your-google-form-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-red-600 text-white px-7 py-3.5 rounded-md font-semibold text-[15px] hover:bg-red-700 transition-colors inline-flex items-center justify-center gap-2"
+              >
+                Register for a Free Demo
+                <ArrowRight size={18} />
+              </a>
+              <a
+                href="#courses"
+                className="border border-stone-300 bg-white text-neutral-800 px-6 py-3.5 rounded-md font-medium text-[15px] hover:border-red-600 hover:text-red-700 transition-colors inline-flex items-center justify-center gap-2"
+              >
+                <BookOpen size={17} />
+                Explore Programs
+              </a>
+            </div>
+          </div>
+
+          {/* Photo Column */}
+          <div className="lg:col-span-6 hero-fade-in-delay">
+            <div className="relative">
+              <div className="overflow-hidden rounded-lg border border-stone-200 bg-white">
+                <img
+                  src="/images/hero-learning.jpg"
+                  alt="Student attending an interactive online tuition class and taking notes"
+                  className="w-full h-[320px] sm:h-[400px] lg:h-[440px] object-cover"
+                  onError={(e) => {
+                    e.currentTarget.src =
+                      "https://placehold.co/800x600/FEF2F2/B91C1C?text=Edigrad+International";
+                  }}
+                />
+              </div>
+              <div className="mt-3 flex items-center justify-between text-xs text-neutral-500">
+                <span>Live interactive sessions &middot; Individual doubt clearance</span>
+                <span className="font-medium text-red-700">School &middot; UG &middot; PG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

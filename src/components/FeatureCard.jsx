@@ -1,16 +1,26 @@
-import React from 'react'
+import React from "react";
 
-const FeatureCard = React.forwardRef(({ icon, title, text, className, style }, ref) => (
-  <div 
-    ref={ref}
-    style={style}
-    className={`${className} bg-white p-6 rounded-xl shadow-lg border border-gray-100 flex flex-col items-center text-center transform transition-all duration-300 hover:shadow-xl hover:-translate-y-2`}>
-    <div className="bg-red-100 text-red-600 p-3 rounded-full mb-4">
-      {icon}
+const FeatureCard = React.forwardRef(
+  ({ number, icon, title, text, className = "", style }, ref) => (
+    <div
+      ref={ref}
+      style={style}
+      className={`${className} p-7 sm:p-8 border-r border-b border-stone-200 flex flex-col h-full`}
+    >
+      <div className="flex items-center justify-between mb-5">
+        <div className="w-10 h-10 rounded-md bg-red-50 text-red-700 flex items-center justify-center">
+          {icon}
+        </div>
+        <span className="text-xs font-semibold tracking-widest text-neutral-400">
+          {number}
+        </span>
+      </div>
+      <h3 className="text-lg font-semibold text-neutral-900 mb-2">{title}</h3>
+      <p className="text-sm text-neutral-600 leading-relaxed">{text}</p>
     </div>
-    <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
-    <p className="text-gray-600">{text}</p>
-  </div>
-));
+  )
+);
 
-export default FeatureCard
+FeatureCard.displayName = "FeatureCard";
+
+export default FeatureCard;

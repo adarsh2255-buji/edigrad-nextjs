@@ -1,71 +1,66 @@
 const GlobalStyles = () => (
   <style>{`
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-    
-    body {
-      font-family: 'Inter', sans-serif;
-    }
-
-    /* --- Scroll-based animation classes --- */
+    /* --- Subtle editorial scroll-reveal --- */
     .scroll-fade-in {
       opacity: 0;
-      transform: translateY(30px);
-      /* Using a nice cubic-bezier for a "pop" effect */
-      transition: opacity 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
-                  transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      transform: translateY(18px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
     }
 
     .scroll-fade-in.is-visible {
       opacity: 1;
       transform: translateY(0);
     }
-    
-    /* --- Load-in animations (unchanged) --- */
-    @keyframes fadeIn {
+
+    /* --- Subtle hero entrance --- */
+    @keyframes fadeUp {
       from {
         opacity: 0;
-        transform: translateY(20px);
+        transform: translateY(14px);
       }
       to {
         opacity: 1;
         transform: translateY(0);
       }
     }
-    
-    /* Custom animation for the hero */
+
     .hero-fade-in {
-       animation: fadeIn 0.8s ease-out 0.2s forwards;
-       opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.1s forwards;
+      opacity: 0;
     }
-    
+
     .hero-fade-in-delay {
-       animation: fadeIn 0.8s ease-out 0.5s forwards;
-       opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.25s forwards;
+      opacity: 0;
     }
 
-    /* Preloader pulse animation */
-    @keyframes pulse {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      50% {
-        opacity: 0.8;
-        transform: scale(1.05);
-      }
-    }
-    .preloader-pulse {
-      animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    .hero-fade-in-delay-2 {
+      animation: fadeUp 0.65s ease-out 0.4s forwards;
+      opacity: 0;
     }
 
-    /* Main site fade-in animation */
+    /* --- Site entrance after preloader --- */
     @keyframes fadeInSite {
       from { opacity: 0; }
       to { opacity: 1; }
     }
     .fade-in-site {
-      animation: fadeInSite 0.5s ease-in forwards;
+      animation: fadeInSite 0.45s ease-out forwards;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-fade-in,
+      .hero-fade-in,
+      .hero-fade-in-delay,
+      .hero-fade-in-delay-2,
+      .fade-in-site {
+        opacity: 1;
+        transform: none;
+        animation: none;
+        transition: none;
+      }
     }
   `}</style>
 );
+
 export default GlobalStyles;
