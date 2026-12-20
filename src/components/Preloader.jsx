@@ -13,7 +13,7 @@ const Preloader = () => {
         }}
       />
       <div className="flex flex-col items-center mt-4 text-center px-4">
-        <span className="font-bold text-3xl text-red-700 font-cent tracking-wide">
+        <span className="font-bold text-3xl text-red-600 font-cent tracking-wide">
           Edigrad International
         </span>
         <span className="text-lg text-neutral-800 italic mt-1 font-commercial">

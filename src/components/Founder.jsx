@@ -7,7 +7,6 @@ const founders = [
     initials: "NV",
     name: "Nithin Varghese",
     role: "Co-Founder & CEO",
-    qualifications: "Bcom Tax, Cooperation, M.com Finance",
     message:
       "Edigrad is committed to unlocking every learner’s potential through personalized education, innovative resources, and expert guidance. We create adaptive learning experiences that nurture individual strengths, foster excellence, and empower every student to achieve their aspirations.",
   },
@@ -15,7 +14,6 @@ const founders = [
     initials: "JKS",
     name: "Jyothish KS",
     role: "Co-Founder & Head of Academics",
-    qualifications: "Bcom Tax, MBA Finance",
     message:
       "Our mission is to translate ambitions into excellence through educational innovation and academic distinction. At Edigrad International, we are dedicated to empowering learners, cultivating intellectual potential, and shaping accomplished individuals for a future of limitless opportunities.",
   },
@@ -23,7 +21,6 @@ const founders = [
     initials: "RS",
     name: "Robin Skaria",
     role: "Co-Founder and Managing Partner",
-    qualifications: "B.com, M.com Finance, CMA Finalist",
     message:
       "Our mission is to transform aspirations into achievements through excellence in education and personalized learning. At Edigrad International, we go beyond traditional education to shape brighter futures, empower individuals, and inspire lifelong success.",
   },
@@ -79,9 +76,6 @@ const Founder = () => {
                     </h3>
                     <p className="text-sm font-medium text-red-700">
                       {founder.role}
-                    </p>
-                    <p className="text-xs text-neutral-500 mt-0.5">
-                      {founder.qualifications}
                     </p>
                   </div>
                 </div>

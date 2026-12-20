@@ -32,7 +32,7 @@ const Header = () => {
             }}
           />
           <div className="flex flex-col leading-none">
-            <span className="font-bold text-lg sm:text-xl text-red-700 font-cent tracking-tight">
+            <span className="font-bold text-lg sm:text-xl text-red-600 font-cent tracking-tight">
               Edigrad International
             </span>
             <span className="text-[15px] sm:text-[16px] text-neutral-800 italic font-commercial leading-tight mt-0.5">
